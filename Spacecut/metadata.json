@@ -1,6 +1,0 @@
-{
-  "name": "SpaceCut - Gestão & Faturamento",
-  "description": "Sistema completo de gestão de barbearia com painel executivo, agenda de atendimentos, controle de clientes e dashboard de faturamento diário, semanal e mensal.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
